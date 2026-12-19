@@ -1,0 +1,61 @@
+name: Ошибка
+description: Расскажите, что сломалось и как повторить проблему.
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Не публикуйте личные данные, QR, коды, пароли, ключи API и файлы профиля.
+        Для проблем безопасности смотрите SECURITY.md. По возможности воспроизведите ошибку в Demo.cmd.
+  - type: input
+    id: version
+    attributes:
+      label: Версия AyuRust
+      placeholder: "0.1.0 или короткий хеш коммита"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Версия Windows и масштаб экрана
+      placeholder: "Windows 11 x64, 125%"
+    validations:
+      required: true
+  - type: dropdown
+    id: demo
+    attributes:
+      label: Удаётся повторить в Demo.cmd?
+      options:
+        - "Да"
+        - "Нет"
+        - "Не проверялось"
+        - "Функция недоступна в демо"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить
+      description: Опишите последовательность действий на вымышленных данных.
+      placeholder: |
+        1. Открываю список тем группы.
+        2. Выбираю первую тему и нажимаю Esc.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидалось
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Дополнительно
+      description: Для рывков укажите частоту монитора, мышь или тачпад и режим Smooth Scroll. Приложите снимок деморежима, если он помогает понять проблему.

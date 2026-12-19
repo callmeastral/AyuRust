@@ -1,0 +1,27 @@
+name: Предложение
+description: Опишите задачу, которую хотите решать в AyuRust.
+title: "[Идея] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Используйте вымышленные примеры. Проверьте, что на снимках нет личных данных и QR входа.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что сейчас неудобно
+      description: Опишите ситуацию, в которой вам не хватает функции.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Как это могло бы работать
+      description: Где вы ожидаете увидеть действие и что должно произойти?
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Дополнительные сведения
+      description: Здесь можно оставить пример из деморежима или ссылку на документацию Telegram.
