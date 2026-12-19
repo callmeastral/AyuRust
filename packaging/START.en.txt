@@ -1,0 +1,43 @@
+AyuRust for Windows x64
+
+AyuRust is an independent, experimental Telegram API client with a Russian
+interface. It is not an official release of Telegram or AyuGram.
+
+TRY IT OFFLINE
+
+After setup, open Start > AyuRust > AyuRust Demo. If you downloaded the ZIP,
+extract it and run Demo.cmd. Both open the same demo with fictional
+conversations. You do not need a phone, an account or a Telegram API key.
+Select the Demo badge by the chat list for examples of message deletion,
+edit history, topics and media. Changing examples resets fictional chats.
+The demo can use the optional Mac emoji pack if already installed.
+To leave the demo, close its window.
+
+CONNECT AN ACCOUNT
+
+1. Start AyuRust.exe. On a clean PC the public build needs your own Telegram
+   application ID and hash. Register a Desktop app at https://my.telegram.org/apps
+   and enter the pair locally. Press F1 for a guide with example field values.
+   This registration is separate from signing in.
+2. Scan the sign-in QR code using Telegram on your phone under Settings >
+   Devices > Link Desktop Device. You can also choose the phone number button
+   and enter the code sent through the channel Telegram indicates.
+3. If you have two-step verification, enter your password only in the client.
+
+Treat sign-in codes, QR images and API details as private. Never send them
+to support. Local accounts and settings are kept under the Windows user
+profile, separately from this directory. Log out before retiring a PC.
+
+OPTIONAL EMOJI ART
+
+After sign-in, open Settings > Messages > Emoji style. Select the Mac
+download button to fetch eight images from AyuGram on GitHub (9.1 MB).
+The client verifies the files. Switch styles without restarting the app.
+System emoji are available without downloading a pack.
+
+LIMITATIONS
+
+This build is unsigned. Check the SHA-256 of the setup file or ZIP against the
+release page before opening it. This is a preview and bugs are possible.
+Do not rely on it as your only client. Read the project README for limitations.
+For the detailed Russian guide open the accompanying Russian text file.
