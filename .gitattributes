@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+*.ico binary
+*.tgs binary
+*.gif binary
+*.mp4 binary
+*.webm binary
+*.webp binary
+RUST-LIBRARY.html linguist-vendored
+THIRD-PARTY.txt linguist-vendored
+assets/ayu-emoji.txt linguist-generated
